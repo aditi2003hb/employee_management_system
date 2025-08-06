@@ -1,0 +1,11 @@
+fastapi
+pydantic
+sqlalchemy
+sqlite
+alembic
+hypercorn
+passlib
+python-jose
+jinja2
+uvicorn
+bootstrap

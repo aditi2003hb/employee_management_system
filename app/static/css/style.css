@@ -1,0 +1,76 @@
+/* Custom Dark Theme CSS */
+
+body {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+    font-family: 'Arial', sans-serif;
+}
+
+.navbar {
+    background-color: #1d2d44;
+}
+
+.navbar-brand {
+    color: #ffffff;
+}
+
+.navbar-brand:hover {
+    color: #63b3ed;
+}
+
+.card {
+    background-color: #2a3b54;
+    color: #e0e0e0;
+    border: 1px solid #1d2d44;
+}
+
+.card-header {
+    background-color: #1d2d44;
+    color: #ffffff;
+}
+
+.table {
+    background-color: #2a3b54;
+    color: #e0e0e0;
+}
+
+.table th {
+    color: #ffffff;
+}
+
+.table tr:hover {
+    background-color: #1d2d44;
+}
+
+button {
+    background-color: #2a3b54;
+    color: #ffffff;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #63b3ed;
+}
+
+form input, form select {
+    background-color: #2a3b54;
+    color: #e0e0e0;
+    border: 1px solid #1d2d44;
+    padding: 10px;
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+form input:focus, form select:focus {
+    border-color: #63b3ed;
+}
+
+footer {
+    background-color: #1d2d44;
+    color: #ffffff;
+    padding: 15px;
+    text-align: center;
+}
